@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<!-- saved from url=(0073)file:///Users/meng/Downloads/OneOS%20%E2%80%94%20Desktop%20Companion.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OneOS — Desktop Companion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./OneOS — Desktop Companion_files/css2" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="ambient ambient-1"></div>
+  <div class="ambient ambient-2"></div>
+  <div class="ambient ambient-3"></div>
+
+  <!-- Desktop Wallpaper Background -->
+  <div class="desktop-wallpaper"></div>
+
+  <!-- Top Brand -->
+  <header class="desktop-header">
+    <div class="brand">
+      <div class="brand-mark">
+        <span class="brand-orb"></span>
+      </div>
+      <div>
+        <h1>OneOS</h1>
+        <p>The Agent is the OS. Apps are just tools.</p>
+      </div>
+    </div>
+    <div class="status-chip" id="systemStatus"><span class="status-dot"></span>Agent Ready</div>
+  </header>
+
+  <!-- Agent Orb Container (Bottom Right) -->
+  <div class="agent-container" id="agentContainer">
+    <!-- Capability Bubbles -->
+    <div class="capability-bubbles" id="capabilityBubbles">
+    <div class="capability-bubble visible" data-scenario="travel">
+      <span class="capability-icon">✈</span>
+      <span class="capability-name">Travel Planning</span>
+    </div>
+  
+    <div class="capability-bubble visible" data-scenario="food">
+      <span class="capability-icon">🍜</span>
+      <span class="capability-name">Food Ordering</span>
+    </div>
+  
+    <div class="capability-bubble visible" data-scenario="meeting">
+      <span class="capability-icon">📅</span>
+      <span class="capability-name">Meeting Scheduling</span>
+    </div>
+  
+    <div class="capability-bubble visible" data-scenario="shopping">
+      <span class="capability-icon">🛒</span>
+      <span class="capability-name">Shopping Assistant</span>
+    </div>
+  
+    <div class="capability-bubble visible" data-scenario="content">
+      <span class="capability-icon">🎬</span>
+      <span class="capability-name">Content Creation</span>
+    </div>
+  </div>
+
+    <!-- Agent Orb with Eyes -->
+    <div class="agent-orb-wrap" id="agentOrb">
+      <div class="agent-orb-ring ring-1"></div>
+      <div class="agent-orb-ring ring-2"></div>
+      <div class="agent-orb-core">
+        <div class="agent-orb-inner"></div>
+        <!-- Eyes -->
+        <div class="agent-eyes">
+          <div class="eye eye-left">
+            <div class="eye-pupil"></div>
+          </div>
+          <div class="eye eye-right">
+            <div class="eye-pupil"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Agent Status -->
+    <div class="agent-status" id="agentStatus">
+      <div class="status-text" id="agentStateLabel">Standing by</div>
+      <div class="status-sub" id="agentStateDesc">Click a capability to begin</div>
+    </div>
+  </div>
+
+  <!-- Floating Glass Window (Hidden by default) -->
+  <div class="glass-window hidden" id="glassWindow">
+    <div class="glass-window-header">
+      <div class="glass-window-title" id="glassWindowTitle">Travel Planning</div>
+      <button class="glass-window-close" id="glassWindowClose">✕</button>
+    </div>
+    <div class="glass-window-content">
+      <!-- Timeline -->
+      <div class="timeline-section" id="timelineSection">
+        <div class="timeline" id="timeline"></div>
+      </div>
+
+      <!-- Reasoning -->
+      <div class="reasoning-section" id="reasoningSection" hidden="">
+        <h4 class="section-title">Agent Reasoning</h4>
+        <div class="reasoning-grid" id="reasoningGrid">
+    <div class="reasoning-card"><div class="reasoning-q">Why this hotel?</div><ul class="reasoning-a"><li>Lowest price at ¥430/night</li><li>Highest rating — 4.8</li><li>Closest to Chunxi Road</li></ul></div>
+  
+    <div class="reasoning-card"><div class="reasoning-q">Why this route?</div><ul class="reasoning-a"><li>Reduced travel time by 28%</li><li>Avoided backtracking</li><li>Grouped food spots near evening plans</li></ul></div>
+  
+    <div class="reasoning-card"><div class="reasoning-q">Why this flight?</div><ul class="reasoning-a"><li>Morning arrival maximizes Day 1</li><li>Fits ¥3,000 budget</li><li>Direct, no layovers</li></ul></div>
+  </div>
+      </div>
+
+      <!-- Output -->
+      <div class="output-section" id="outputSection" hidden="">
+        <div id="outputContent">
+        <div class="plan-summary">
+          <div class="stat-card"><div class="stat-value">4</div><div class="stat-label">Days</div></div>
+          <div class="stat-card"><div class="stat-value">¥2,880</div><div class="stat-label">Total</div></div>
+          <div class="stat-card"><div class="stat-value">¥120</div><div class="stat-label">Buffer</div></div>
+          <div class="stat-card"><div class="stat-value">6</div><div class="stat-label">Tools Used</div></div>
+        </div>
+        <div class="route-cards">
+          <div class="route-card expanded">
+            <div class="route-header"><div><div class="route-day">Day 1</div><div class="route-preview">Panda Base → Chunxi Road → Taikoo Li</div></div><div class="route-chevron">▾</div></div>
+            <div class="route-stops"><div class="route-stop-list"><div class="route-stop"><div class="stop-icon">🐼</div><div>Panda Base <span style="color:var(--text-muted);font-size:0.75rem">08:30</span></div></div><div class="stop-arrow">↓</div><div class="route-stop"><div class="stop-icon">🍜</div><div>Chen Mapo Tofu <span style="color:var(--text-muted);font-size:0.75rem">12:00</span></div></div><div class="stop-arrow">↓</div><div class="route-stop"><div class="stop-icon">🛍</div><div>Chunxi Road <span style="color:var(--text-muted);font-size:0.75rem">14:00</span></div></div><div class="stop-arrow">↓</div><div class="route-stop"><div class="stop-icon">✨</div><div>Taikoo Li <span style="color:var(--text-muted);font-size:0.75rem">17:30</span></div></div></div></div>
+          </div>
+          <div class="route-card">
+            <div class="route-header"><div><div class="route-day">Day 2</div><div class="route-preview">Wuhou Shrine → Jinli Alley → Hotpot</div></div><div class="route-chevron">▾</div></div>
+            <div class="route-stops"><div class="route-stop-list"><div class="route-stop"><div class="stop-icon">🏛</div><div>Wuhou Shrine <span style="color:var(--text-muted);font-size:0.75rem">09:00</span></div></div><div class="stop-arrow">↓</div><div class="route-stop"><div class="stop-icon">🏮</div><div>Jinli Alley <span style="color:var(--text-muted);font-size:0.75rem">12:00</span></div></div><div class="stop-arrow">↓</div><div class="route-stop"><div class="stop-icon">🔥</div><div>Shujiuxiang Hotpot <span style="color:var(--text-muted);font-size:0.75rem">18:00</span></div></div></div></div>
+          </div>
+          <div class="route-card">
+            <div class="route-header"><div><div class="route-day">Day 3</div><div class="route-preview">Dujiangyan → Qingcheng Mountain</div></div><div class="route-chevron">▾</div></div>
+            <div class="route-stops"><div class="route-stop-list"><div class="route-stop"><div class="stop-icon">💧</div><div>Dujiangyan <span style="color:var(--text-muted);font-size:0.75rem">08:00</span></div></div><div class="stop-arrow">↓</div><div class="route-stop"><div class="stop-icon">⛰</div><div>Mount Qingcheng <span style="color:var(--text-muted);font-size:0.75rem">13:30</span></div></div></div></div>
+          </div>
+          <div class="route-card">
+            <div class="route-header"><div><div class="route-day">Day 4</div><div class="route-preview">People's Park → Kuanzhai → Departure</div></div><div class="route-chevron">▾</div></div>
+            <div class="route-stops"><div class="route-stop-list"><div class="route-stop"><div class="stop-icon">🍵</div><div>People's Park <span style="color:var(--text-muted);font-size:0.75rem">09:00</span></div></div><div class="stop-arrow">↓</div><div class="route-stop"><div class="stop-icon">🏘</div><div>Kuanzhai Alley <span style="color:var(--text-muted);font-size:0.75rem">11:30</span></div></div><div class="stop-arrow">↓</div><div class="route-stop"><div class="stop-icon">✈</div><div>Airport transfer <span style="color:var(--text-muted);font-size:0.75rem">15:00</span></div></div></div></div>
+          </div></div>
+        <div class="comparison-blocks">
+          <div class="comparison-block expanded">
+            <div class="comparison-header"><span class="comparison-title">🏨 Hotels</span><span class="route-chevron">▾</span></div>
+            <div class="comparison-body"><table class="comparison-table"><thead><tr><th>Platform</th><th>Price</th><th>Rating</th></tr></thead>
+              <tbody><tr><td>Booking</td><td>¥480</td><td>4.6</td></tr><tr><td>Trip.com</td><td>¥450</td><td>4.7</td></tr><tr class="best"><td>Agoda</td><td>¥430</td><td>4.8</td></tr></tbody></table></div>
+          </div>
+          <div class="comparison-block">
+            <div class="comparison-header"><span class="comparison-title">✈ Flight</span><span class="route-chevron">▾</span></div>
+            <div class="comparison-body"><div class="flight-rec"><div><div class="flight-time">08:15 → 10:40</div><div class="flight-detail">PVG → CTU · China Eastern</div></div><div class="flight-price">¥680</div></div></div>
+          </div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Result Card (Hidden by default) -->
+  <div class="result-card" id="resultCard" hidden="" style="display: none;">
+    <div class="result-card-header">
+      <div class="result-card-icon" id="resultIcon">✓</div>
+      <div class="result-card-title">Task Complete</div>
+      <button class="result-card-close" id="resultCardClose">✕</button>
+    </div>
+    <div class="result-card-content" id="resultCardContent">
+        <div class="plan-summary">
+          <div class="stat-card"><div class="stat-value">4</div><div class="stat-label">Days</div></div>
+          <div class="stat-card"><div class="stat-value">¥2,880</div><div class="stat-label">Total</div></div>
+          <div class="stat-card"><div class="stat-value">¥120</div><div class="stat-label">Buffer</div></div>
+          <div class="stat-card"><div class="stat-value">6</div><div class="stat-label">Tools Used</div></div>
+        </div>
+        <div class="route-cards">
+          <div class="route-card expanded">
+            <div class="route-header"><div><div class="route-day">Day 1</div><div class="route-preview">Panda Base → Chunxi Road → Taikoo Li</div></div><div class="route-chevron">▾</div></div>
+            <div class="route-stops"><div class="route-stop-list"><div class="route-stop"><div class="stop-icon">🐼</div><div>Panda Base <span style="color:var(--text-muted);font-size:0.75rem">08:30</span></div></div><div class="stop-arrow">↓</div><div class="route-stop"><div class="stop-icon">🍜</div><div>Chen Mapo Tofu <span style="color:var(--text-muted);font-size:0.75rem">12:00</span></div></div><div class="stop-arrow">↓</div><div class="route-stop"><div class="stop-icon">🛍</div><div>Chunxi Road <span style="color:var(--text-muted);font-size:0.75rem">14:00</span></div></div><div class="stop-arrow">↓</div><div class="route-stop"><div class="stop-icon">✨</div><div>Taikoo Li <span style="color:var(--text-muted);font-size:0.75rem">17:30</span></div></div></div></div>
+          </div>
+          <div class="route-card">
+            <div class="route-header"><div><div class="route-day">Day 2</div><div class="route-preview">Wuhou Shrine → Jinli Alley → Hotpot</div></div><div class="route-chevron">▾</div></div>
+            <div class="route-stops"><div class="route-stop-list"><div class="route-stop"><div class="stop-icon">🏛</div><div>Wuhou Shrine <span style="color:var(--text-muted);font-size:0.75rem">09:00</span></div></div><div class="stop-arrow">↓</div><div class="route-stop"><div class="stop-icon">🏮</div><div>Jinli Alley <span style="color:var(--text-muted);font-size:0.75rem">12:00</span></div></div><div class="stop-arrow">↓</div><div class="route-stop"><div class="stop-icon">🔥</div><div>Shujiuxiang Hotpot <span style="color:var(--text-muted);font-size:0.75rem">18:00</span></div></div></div></div>
+          </div>
+          <div class="route-card">
+            <div class="route-header"><div><div class="route-day">Day 3</div><div class="route-preview">Dujiangyan → Qingcheng Mountain</div></div><div class="route-chevron">▾</div></div>
+            <div class="route-stops"><div class="route-stop-list"><div class="route-stop"><div class="stop-icon">💧</div><div>Dujiangyan <span style="color:var(--text-muted);font-size:0.75rem">08:00</span></div></div><div class="stop-arrow">↓</div><div class="route-stop"><div class="stop-icon">⛰</div><div>Mount Qingcheng <span style="color:var(--text-muted);font-size:0.75rem">13:30</span></div></div></div></div>
+          </div>
+          <div class="route-card">
+            <div class="route-header"><div><div class="route-day">Day 4</div><div class="route-preview">People's Park → Kuanzhai → Departure</div></div><div class="route-chevron">▾</div></div>
+            <div class="route-stops"><div class="route-stop-list"><div class="route-stop"><div class="stop-icon">🍵</div><div>People's Park <span style="color:var(--text-muted);font-size:0.75rem">09:00</span></div></div><div class="stop-arrow">↓</div><div class="route-stop"><div class="stop-icon">🏘</div><div>Kuanzhai Alley <span style="color:var(--text-muted);font-size:0.75rem">11:30</span></div></div><div class="stop-arrow">↓</div><div class="route-stop"><div class="stop-icon">✈</div><div>Airport transfer <span style="color:var(--text-muted);font-size:0.75rem">15:00</span></div></div></div></div>
+          </div></div>
+        <div class="comparison-blocks">
+          <div class="comparison-block expanded">
+            <div class="comparison-header"><span class="comparison-title">🏨 Hotels</span><span class="route-chevron">▾</span></div>
+            <div class="comparison-body"><table class="comparison-table"><thead><tr><th>Platform</th><th>Price</th><th>Rating</th></tr></thead>
+              <tbody><tr><td>Booking</td><td>¥480</td><td>4.6</td></tr><tr><td>Trip.com</td><td>¥450</td><td>4.7</td></tr><tr class="best"><td>Agoda</td><td>¥430</td><td>4.8</td></tr></tbody></table></div>
+          </div>
+          <div class="comparison-block">
+            <div class="comparison-header"><span class="comparison-title">✈ Flight</span><span class="route-chevron">▾</span></div>
+            <div class="comparison-body"><div class="flight-rec"><div><div class="flight-time">08:15 → 10:40</div><div class="flight-detail">PVG → CTU · China Eastern</div></div><div class="flight-price">¥680</div></div></div>
+          </div>
+        </div></div>
+  </div>
+
+  <script src="./app.js"></script>
+
+
+</body></html>
